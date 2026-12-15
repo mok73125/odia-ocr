@@ -49,6 +49,8 @@ The training run itself recorded that final models trained with the same setting
 
 Errors seen in a 3-line trial: ଳ read as ଲ, ଁ read as ି, a stray extra vowel sign, and କ read as ଜ.
 
+Each retrained model is added to [`RESULTS.md`](RESULTS.md).
+
 ## How it was made
 
 - Base: `ori.traineddata` from [tesseract-ocr/tessdata_best](https://github.com/tesseract-ocr/tessdata_best).
