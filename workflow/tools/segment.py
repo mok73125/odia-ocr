@@ -14,7 +14,9 @@ args = sys.argv[3:]
 pat = 'p-{}.png'
 if args and args[0].startswith('--pattern='):
     pat = args[0].split('=',1)[1]; args = args[1:]
-pages = args or [f'{n:02d}' for n in range(2, 15)]
+import glob, re
+_rx = re.compile('^' + re.escape(pat).replace(r'\{\}', r'(\d+)') + '$')
+pages = args or sorted(m.group(1) for m in (_rx.match(os.path.basename(f)) for f in glob.glob(f'{src}/*')) if m)  # every page image present
 os.makedirs(out, exist_ok=True)
 
 for pg in pages:

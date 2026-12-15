@@ -4,9 +4,11 @@
 # usage: python3 -I tools/fontkey.py P_DIR [thr]
 import sys, os, numpy as np, cv2, json
 P = sys.argv[1]; THR = float(sys.argv[2]) if len(sys.argv) > 2 else 0.15
+import glob as _g, re as _re
+def _pages(P): return sorted(int(_re.search(r'p-(\d+)\.png', f).group(1)) for f in _g.glob(f'{P}/src/pages/p-*.png'))  # every page image present
 OUT = f'{P}/notes/fontkey'; os.makedirs(OUT, exist_ok=True)
 pages, blobs = {}, []
-for n in range(3, 15):
+for n in _pages(P):
     im = cv2.imread(f'{P}/src/pages/p-{n:02d}.png', cv2.IMREAD_GRAYSCALE)
     pages[n] = im; h, w = im.shape
     bw = (im < 140).astype(np.uint8); bw[int(h * 0.955):, :] = 0

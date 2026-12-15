@@ -7,7 +7,8 @@
 cd "$(dirname "$0")/.."
 n=$1; pairs=$2; it=${3:-800}; seed=${4:-1}; th=${5:-2}; lr=${6:-0.002}
 AUG_SEED=$seed python3 -I tools/augment.py $pairs train/${n}_img train/${n}_aug.tsv 3 >/dev/null
-cat $pairs train/${n}_aug.tsv > train/${n}_all.tsv
+# augment.py already writes the original lines too; keep each line id once (duplicates were built in parallel and corrupted each other)
+cat $pairs train/${n}_aug.tsv | awk -F"\t" "!seen[\$1]++" > train/${n}_all.tsv
 s=$(date +%s)
 OMP_THREAD_LIMIT=$th LSTM_EXTRA="--learning_rate $lr --reset_learning_rate" python3 -I tools/pipeline.py . $n train/${n}_all.tsv $it /nonexistent > train/${n}_run.log 2>&1
 e=$(( $(date +%s) - s )); m=train/models/$n.traineddata

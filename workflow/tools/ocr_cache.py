@@ -7,5 +7,5 @@ def ocr_line(img, model, cache_dir):
     f = os.path.join(cache_dir, key + '.txt')
     if os.path.exists(f): return open(f, encoding='utf-8').read()
     td = os.path.dirname(model); lang = os.path.basename(model).replace('.traineddata', '')
-    t = subprocess.run(['tesseract', img, '-', '--psm', '7', '--tessdata-dir', td, '-l', lang], capture_output=True, text=True).stdout
+    t = subprocess.run([os.environ.get('TESSERACT', 'tesseract'), img, '-', '--psm', '7', '--tessdata-dir', td, '-l', lang], capture_output=True, text=True).stdout
     open(f, 'w', encoding='utf-8').write(t); return t

@@ -9,7 +9,9 @@
 import sys, os, re, glob, difflib, subprocess, collections, unicodedata, numpy as np, cv2
 # MODEL may be omitted (or '-'): then train/models/CURRENT.traineddata, a link to the model in use (set 2026-10-27).
 P = sys.argv[1]; MODEL = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] != '-' else f'{P}/train/models/CURRENT.traineddata'
-pages = sys.argv[3:] or [f'{n:02d}' for n in range(3, 15)]
+import glob as _g, re as _re
+def _pages(P): return sorted(int(_re.search(r'p-(\d+)\.png', f).group(1)) for f in _g.glob(f'{P}/src/pages/p-*.png'))  # every page image present
+pages = sys.argv[3:] or [f'{n:02d}' for n in _pages(P)]
 OUT = f'{P}/packets'; os.makedirs(OUT, exist_ok=True)
 nfc = lambda s: unicodedata.normalize('NFC', ' '.join(s.split()))
 MARK = re.compile(r'\{\?([^}]*)\}')

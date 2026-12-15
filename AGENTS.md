@@ -12,7 +12,7 @@ This repo holds a Tesseract 5 line-recognition model for old letterpress Odia. I
 
 ## Improving it
 
-- To adapt it to another book, fine-tune it on lines of that book whose text is settled. `workflow/WORKFLOW.md` describes the process we used. The scripts in `workflow/` have only been syntax-checked, not run end to end, and the training data is not in this repo.
+- To adapt it to another book, fine-tune it on lines of that book whose text is settled. `workflow/WORKFLOW.md` describes the process we used; `examples/run_example.sh` runs its machine-only stages on a synthetic project and shows the folder layout. The AI-agent stages (briefs, judging) were not re-run in this repo, and the real book's data is not included.
 - Test only on lines the model was not trained on. Say who checked the reference text.
 - Record each retrained model as a new row in `RESULTS.md`, including worse results.
 - Do not add a book's text or page images to this repo unless you know it is public domain or you have permission. Say where that was established.

@@ -9,7 +9,9 @@
 # writes P/notes/disagreements2.md and P/notes/disagreements2.tsv
 import sys, re, os, difflib, unicodedata
 P = sys.argv[1]
-pages = sys.argv[2:] or [f'{n:02d}' for n in range(3, 15)]
+import glob as _g, re as _re
+def _pages(P): return sorted(int(_re.search(r'p-(\d+)\.png', f).group(1)) for f in _g.glob(f'{P}/src/pages/p-*.png'))  # every page image present
+pages = sys.argv[2:] or [f'{n:02d}' for n in _pages(P)]
 nfc = lambda s: unicodedata.normalize('NFC', s)
 
 def prim(s):

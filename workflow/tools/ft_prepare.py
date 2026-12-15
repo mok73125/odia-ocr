@@ -28,7 +28,7 @@ def make(job):
     im = ImageOps.expand(Image.open(img).convert('L'), border=12, fill=255)
     p = f'{out}/{lid}.png'; im.save(p); w, h = im.size
     open(f'{out}/{lid}.box', 'w', encoding='utf-8').write(f'WordStr 0 0 {w} {h} 0 #{gt}\n\t 0 0 {w} {h} 0\n')
-    r = subprocess.run(['tesseract', p, f'{out}/{lid}', '--psm', '7', '--tessdata-dir', td, '-l', 'ori', 'lstm.train'],
+    r = subprocess.run([os.environ.get('TESSERACT', 'tesseract'), p, f'{out}/{lid}', '--psm', '7', '--tessdata-dir', td, '-l', 'ori', 'lstm.train'],
                        capture_output=True, text=True)
     if os.path.exists(dst): shutil.copyfile(dst, c); return lid, True, 'made'
     return lid, False, r.stderr[-300:]

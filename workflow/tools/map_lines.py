@@ -3,12 +3,14 @@
 # by character similarity (dynamic programming). Writes notes/linemap.tsv: page, lineA, crop, similarity.
 # usage: python3 -I tools/map_lines.py P_DIR [pages...]
 import sys, os, re, glob, subprocess, difflib, unicodedata
-P = sys.argv[1]; pages = sys.argv[2:] or [f'{n:02d}' for n in range(3, 15)]
+import glob as _g, re as _re
+def _pages(P): return sorted(int(_re.search(r'p-(\d+)\.png', f).group(1)) for f in _g.glob(f'{P}/src/pages/p-*.png'))  # every page image present
+P = sys.argv[1]; pages = sys.argv[2:] or [f'{n:02d}' for n in _pages(P)]
 nfc = lambda s: unicodedata.normalize('NFC', s)
 def prim(s):
     s = re.sub(r'\{\?\?[^}]*\}', '?', s); return re.sub(r'\{\?([^|}]*)(\|[^}]*)?\}', r'\1', s)
 def ocr(img):
-    r = subprocess.run(['tesseract', img, '-', '--psm', '7', '--tessdata-dir', f'{P}/tools/tessdata', '-l', 'ori'],
+    r = subprocess.run([os.environ.get('TESSERACT', 'tesseract'), img, '-', '--psm', '7', '--tessdata-dir', f'{P}/tools/tessdata', '-l', 'ori'],
                        capture_output=True, text=True)
     return nfc(r.stdout.strip())
 rows = []
