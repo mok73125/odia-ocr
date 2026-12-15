@@ -1,0 +1,129 @@
+# VERIFIED font-key rules (checked by me with shape_search on all occurrences). cluster ids <TAB> reading <TAB> evidence
+C17,C131	ହି	C17 57x: ରହିଲା, କହିଲେ, କହିବା, ସେହିମତ, କହିଦେଲ, ରହିଛି; C131 10x: ନାହିଁ, ଚାହିଁ, ମୁହିଁ, ନାଶହିଁ (ହିଁ contains ହି)
+C47	ହୁ	28x (p11 y1857 = ଦ୍ୱା misclustered, moved to C862 after judge batch 6 + my check);: ବାହୁଡ଼, ମହାବାହୁ, ଯହୁଁ, ହୁଅଇ
+C22,C164	ରି	51x + 8x: କରି, ଶୁଣିକରି, ହରିରସ (next to plain ର), ପଚାରିଲୁ, ଛାଡ଼ିକରି
+C214	ଦି	6x: ଦିଶେ, ଦିଶିଲା, ଦିନୁ ଦିନୁ (plain ଦ lacks the inner stroke)
+C92	ନ୍ତି	16x, all 3pl verbs: ବୋଲନ୍ତି, କହନ୍ତି, ଯାନ୍ତି, ଥାଆନ୍ତି, ମଣନ୍ତି
+C23,C63	ଲା|ଲୋ	51x + 24x: କମଲ-ଲୋଚନ shows େ+C23 with no separate ā → ā fused; ଗଲା, ହୋଇଲା, ନଇଲା; refrain େ+C63 = ଲୋ
+C120,C127	ତ୍ର	11x+11x: ତ୍ରିକୂଟ, ତ୍ରିବେଣୀ, ସୂତ୍ରେ, ପୁତ୍ର (same hooded sort; NOT ନ୍ଧ)
+C379	ନି	3x: ନିଶାକାଳ, ବେନି (×2)
+C224	କି	6x: ଡାକିଲେ (decisive), ଠକି, କିଏ, ସିଦ୍ଧି କି
+C74	ଛ	20x: always the verb ଛ(ା)ଡ଼ "leave"; body same as plain ଛ C161 (C246 is ଛି, see its rule); no ā bar printed after it, so diplomatic ଛଡ଼ (standard ଛାଡ଼ goes in notes)
+C32	ଅ	40x: ଅର୍ଥ, ଅର୍ଜୁନ, ଅନ୍ୟ, ଅକ୍ଷର, ଅକ୍ରୂର, ଅଛଇ
+C112	ଆ	13x: ଆପେ, ଆଜ, ଆଶ୍ରା, ଆଦ୍ୟ, ଆଧାର, ଆଣି, ଆକାଶ (separate sort from ଅ = C32)
+C52	ଚା	21x after split: ପଚାରିଲେ, ପଚାରଇ, ଚାହିଁ, ବିଚାର (fused ā; readers often wrote ଗୃ)
+C856	ୟ	6x, split off old C52 by 2-means (blobs_orig.npz = before split): ନୟନେ, ନୟନରୁ, ମାୟା, ଦୟାକର
+C29	ଥ	41x (agent batch 3, checked by me on sheet): ଅର୍ଥ, ପାର୍ଥ, କଥା, ମଥୁରା; ā always separate
+C30	ୁ	36x after split: separate ୁ sign under ଜ, ଥ, ଷ, ଧ (ଅର୍ଜୁନ, ମଥୁରା, ଚକ୍ଷୁ, ସାଧୁ)
+C859	ୂ	4x split off C30: ଅକ୍ରୂର, ଶୂନ୍ୟରେ, ଶୂନ୍ୟସ୍ଥାନ, ମଧୁସୂଦନ (agent's ୂ list + its 1 unsure = exactly this split)
+C31	ପୁ	40x fused: ପୁଣ, ପୁଣି, ପୁତ୍ର, ପୁରୁଷ, ମଧୁପୁର
+C34	ଟ	38x: ଅଟଇ, ଗୋଟା, ଟଳ ଟଳ, କଟକ; readers' ଝ/ଠ on p07 are errors
+C35	ଣ୍ଡ	36x: ପିଣ୍ଡ, ବ୍ରହ୍ମାଣ୍ଡ, ଦଣ୍ଡ
+C36	ପ	36x plain ପ: ପାର୍ଥ, ପରମ, ପଦେ
+C37	ତ	36x: ମୋତେ, ଭକତ, ଜଗତଜୀବନ, ଦୂତପଣେ
+C38	ରା	34x fused: ମଥୁରା, ବଳରାମ, ନାରାୟଣ (odd ଗୁ piece p7 y913 moved to C860)
+C39	ଏ	34x: ଏହା, ଏକ, ଏବେ, word-final ବେଢ଼ାଏ
+C40	କୁ	17x after 3-way split: ଜୀବକୁ, ପରମକୁ, ପିଣ୍ଡକୁ, କୁଙ୍କୁମ (C858 = worn ବୁ/କୁ mix, NOT ruled)
+C857	ତୁ	9x split off C40: ତୁମ୍ଭେ, ହେତୁ, ଅଣହେତୁ, ତୁଣ୍ଡ (= agent's ତୁ list exactly)
+C41	ମ	33x: ପରମ, ମୋତେ, ମହାବାହୁ, ମାଧବ
+C3,C4,C8	େ|ୋ|ୌ	208+202+88x e-sign written before its consonant (agent batch 1; distinctive shape, my glance at sheets); counts toward େ, ୋ, ୌ
+C5	ର	172x after moving 7 agent-listed odd pieces (ବ, ଲ fragment, unsure) to C862
+C7	ବ	94x after moving p12 y728 (ଦ, the ଦଶେ spot), p6 y1718 (ର), p8 y1817 (doubted) to C862
+C9	କ	81x after moving 3 ଚ, 1 ବ, 1 title fragment to C862
+C10	ପ	77x: ପାର୍ଥ, ପରମ, ପିଣ୍ଡ, ପଦ
+C11	ସ	51x after split: ସେ, ସଂସାର, ନାସା, ଦାସ, ମଧୁସୂଦନ
+C861	ପ	22x split off C11 (p5 y1413 moved back to ସ C11 after judge batch 4 + my side-by-side: I had been wrong) using the agent's occurrence list; k-means disagreed on 4 pieces and I checked all 4 by eye: the agent was right each time
+C12	ମ	72x
+C13,C14	ଇ	67+65x: ହୋଇଲା, ବୋଇଲ, ଥାଇ, ଭାଇ
+C15	ଲି	65x fused (agent batch 2 + my sheet000 check): କୋଇଲି, ବୋଲି, ଲିପିଲି
+C16	ବ	59x after moving 4 ର (p7) + 1 damaged (p11 y723) to C862
+C18	ର	56x: ପରମ, ଚରଣେ, ଅକ୍ଷର
+C20	ନ	52x: ନନ୍ଦ, ଅର୍ଜୁନ, ନାମ
+C21	େ|ୋ|ୌ	51x e-sign
+C24	ଯ	47x after moving ପ (p5 y1347) + broken (p7 y774) to C862
+C25	ଦ	32x after split; checked all 32 on sheet: ଦେହ, ଦେଇ, ପଦ, ଦାମୋଦର, ଦୋଷ
+C863	ବ	13x split off C25 by agent list; checked all 13: ବୋଲେ, ବଚନେ, ଜୀବ, ବାହୁଡ଼, ବଳରାମ
+C26	ଣ	42x: ଶୁଣ, ପୁଣ, ହୋଇଣ
+C28	ଲ	39x plain ଲ after moving ଇ (p4 y644) + ର (p6 y249) to C862: ଗଲେ, ବୋଲେ, ଫାଲଗୁନ
+C6	ହ	111x plain ହ (long underline intrinsic; verified by me earlier, shape_search C6)
+C361	ର୍ବ	3x reph fused on ବ: ସର୍ବତ୍ର, ପୂର୍ବ ×2 (judge-pilot agent found it; I checked the sheet)
+C76,C163	ଳ	20+8x: କମଳ, କଜ୍ଜ୍ୱଳ, ଫଳ, ବଳରାମ, ବାଳୀ, ଢଳ (agent batch 4; I checked sheets): no ଲ tail, closes at baseline
+C216	ଳି	6x fused: ଚଳିଗଲା, ଢଳିଣି, ଯାଉଁଳି
+C95	ଥ	15x: ପାର୍ଥ, ମଥୁରା, ଅର୍ଥ
+C133	ଣ	10x: ପୁଣ, ହୋଇଣ, କ୍ଷଣକ
+C175	ଣ୍ଡ	8x: ପିଣ୍ଡ, ଖଣ୍ଡ, ବ୍ରହ୍ମାଣ୍ଡ
+C252	ୁ	5x under ଜ (ଅର୍ଜୁନ ×4) and ଧ୍ରୁବ
+C167,C187	ଡ	8+7x Z-form ଡ (with separate nukta = ଡ଼): ଛଡ଼, ବାହୁଡ଼, ପଡ଼ି
+C230,C264	ଡ	6+5x loop-form ଡ: ଡାକ, ଡାଳ, ଡାହାଣ, 'ଡ ଅକ୍ଷର', ଝଗଡ଼ା
+C228	ଡି|ଡ଼ି	6x fused ଡି (Z form; nukta separate): ପଡ଼ିଲା, ଛାଡ଼ିକରି
+C84	କ	17x after moving ଚ (p7 y636) to C862
+C160	ଢ	6x after moving p8 y464 (heading, open loop) and p13 y1467 (ଚ) to C862: ଢଳ ଢଳ, ଢଳଇ, ବେଢାଏ
+C62	ନି	24x: ନିଷ୍କଳ, ବେନି, ନିଶାକାଳେ, ନିଜ (judge batch 3 proposal; sheet checked by me)
+C79	ଭା	20x fused: ଶୋଭା, ଭାବଗ୍ରାହୀ, ଭାଇ
+C174	ତ	8x: ମୋତେ, ଗହନତ, ତେଣୁ
+C206	ତି	6x fused: ପ୍ରକୃତି, ମୋତି, ସେହିମତି
+C242	ହି	5x: ମୁହିଁ, ରହିଲ, ନାହିଁ
+C495	ଘ	2x: ଘର, ଘେନି
+C102	ଲୁ	13x: ପଚାରିଲୁ ×8, ଲୁହ, କହିଦେଲୁ
+C159,C250	ଜ୍ଜ	8+5x: ଜ with a looped subscript ଜ below (plain ଜ C276/C531 lacks it): ଅର୍ଜ୍ଜୁନ (p3-p5), କଜ୍ଜ୍ୱଳ; two judge agents independently + my sheet check
+C375	ତି	3x fused: ପ୍ରକୃତି ×2, କ୍ଷତିରେ (judge batch 6; sheet checked)
+C246,C383	ଛି	5+3x: same contexts incl. decisive "ଶାସ୍ତ୍ରେ ଅଛି କହି" (3x, one in gold p13 L10 agreed by both readers); plain ଛ (C161) already has the double-loop bottom, the raised arc + inner stroke = ି (judge batch 7; checked by me). Earlier "C246 = ଛୁ" was WRONG
+C864	ଦି	4x split off mixed C219 (rest = bold ବ): ଦିଶିଲା, ସାତଦିନ ×2, ଦିବ୍ୟ; ଦ with inner stroke like C214 (second-look agent s8; I checked the sheet)
+C107	ବି	12x after moving p6 y248 (ବାଣୀ context) to C862: ବ with inner upper-left stroke in ବିଅର୍ଥ ×2, ବିଷ୍ଣୁ, ବିରସ, ବିନୟ, ସ୍ଥବିର ×2, ବିଶ୍ୱମ୍ଭର, ଆଣିବି, ବିଚାରିଣ, ବିଚାର; plain ବ lacks the stroke (s6 vs s1/s8 disagreement settled by me on the sheet; 1973 ବଅର୍ଥ modernises)
+C222	ଧ୍ୟ	6x, only in ମଧ୍ୟ- words (ମଧ୍ୟେ ×3, ମଧ୍ୟରେ ×2, ମଧ୍ୟେ p13); distinct from plain ଧ C96 (ଧାନ, ଧର୍ମ, ଧନ୍ୟ, ଧାଇଁ): one fused sort, so the ୟ IS printed (agent s6; s4 + my earlier gold 'ମଧେ' were wrong)
+C208,C739	ନ୍ଧ	6+1x: ଅନ୍ଧାର, ବନ୍ଧନ, କ୍ଷନ୍ଧଣି/ବନ୍ଧଣି, and ବନ୍ଧ p07 L03 (checked side by side; not କ୍ଷ C93)
+C108	ଘ	13x (ଘର, ଘୋଟି, ଘେନ, ଘଟଣ, ଥକାଘର); sheet checked 2026-10-27 06:48 after rule_precheck CONSISTENT 5/5
+C71	ଳ	21x (ଟଳ, ଡାଳ, ବେଳେ, ଥଳ, କମଳ, ସଳଖ, ଖେଳ); sheet checked 06:48; precheck CONSISTENT 5/5
+C93,C114	କ୍ଷ	15+13x (କ୍ଷୀର, କ୍ଷଣ, କ୍ଷମା, ଲକ୍ଷ୍ମୀ, ଅକ୍ଷର, ବୃକ୍ଷ, କ୍ଷୀଣ); two sorts of one conjunct; sheets checked 06:48; precheck 4/4, 4/4
+C157,C134	ଟି	9+10x (କୁଟି, ଗୋଟି, ମୁଖଟି, ହୁଁଟି); sheets checked 06:48; precheck 3/3, 6/6
+C170	ରି	8x (କରି, ପରି, ଧରିବ, ଶ୍ରୀହରି); sheet checked 06:48; precheck 5/5
+C77	ନ୍ଦ	20x (ନନ୍ଦ, ବୃନ୍ଦାବନ, ସୁନ୍ଦର, ମୁକୁନ୍ଦ, ଇନ୍ଦ୍ର with separate ra-phala); sheet checked 06:48; precheck 7/7
+C155	ରି|ବି	9x: ରି in ସରିଲେ, ପଚାରିଲୁ etc.; ବି (ବ + right-hand i-hook) in ଗୋବିନ୍ଦ, ଅପବିତ୍ର, ପବିତ୍ର p10 L08 (plain ବ C7 lacks the hook); sheet + zoom checked 06:57
+C140	ଥି|ଧି	9x: ଥି in ଥିଲେ, ଥିବାଯାଏ, ଧର୍ମଥିଲା, ଭଜଥିଲେ; the same sort also in ଯୁଧିଷ୍ଠିର p08 (one sort used for ଥି and ଧି, or a misprint there); sheet checked 06:58
+C324	ତ୍ନ	4x: ରତ୍ନ p12 L03, L05, L06 (ନାମରତ୍ନ) and ଡାଳରତ୍ନ p07 L18; the p07 L17 sort sits in C146 as an outlier but matches by eye; medium (p12 reading partly on sense)
+C865	ଚ	15x (+ p06 y1857 ବଚନ from C42, 11:50), split 2026-10-27 from C61 (3) and C259/C110/C862/C315/C111/C269 (11), each read in its word on the sheet: ଚରଣେ, ଚକ୍ଷୁ, ଚଳିଗଲା, ଚଳୁଥାଇ, ବଚନେ, ଚନ୍ଦ୍ର; all 14 one shape (sheet C865)
+C61	ଗ	22x after moving 3 ଚ to C865: ଗଲେ, ଗୋଟା, ଝଗଡ଼ା, ଗଲା, ଗହନତ, ଭଗବାନ, ରାଗେ (sheet look: all have ଗ's right stem)
+C72,C299	ଜୀ	21x + C299 4x (ଜୀବ, ଜୀବକୁ; sheet: same ଜୀ), all ଜୀ on the sheet: ଜୀବ, ଜଗତଜୀବନ, ଜୀବର, ଜୀବଗଲେ
+C45,C42	ଗ	C45 30x, C42 32x after moving p06 y1857 (ବଚନ, a ଚ) to C865; sheets: all have ଗ's right stem: ଗଲା, ଗଲେ, ଗୋଟି, ଗୋପପୁର, ଆଗରେ, ଭଗବାନ
+C67,C104	ଶ	C67 23x, C104 13x (p08 y969 is a broken ଶ in ନାଶ); sheets: ଶଶୀ, ଦିଶେ, ନିରାଶ, ଶୋଭା, ଆଶା, କେଶବ. NOT C80: mixed ଶ/ଶୂ (p13 y1605 in ଶଶୀ is a heavily inked ଶ: fit 0.98 vs ଷ 0.78–0.84, checked 12:30)
+C68	ଶୁ	23x, all the joined ଶୁ on the sheet: ଶୁଣି, ଶୁଣିକରି, ଶୁଣ
+C91	ଷ୍ଣ	15x after moving ଷ୍ଠ of ଯୁଧିଷ୍ଠିର (p10 y892) to C866, all ଷ୍ଣ of କୃଷ୍ଣ on the sheet: କୃଷ୍ଣ, କୃଷ୍ଣର, କୃଷ୍ଣଦାସ
+C49,C90,C132	ଅ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C49 28x (all seen 12:20); C90 16x (all seen); C132 10x (all seen)
+C57,C166	ଇ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C57 25x (all seen 12:20); C166 8x (all seen)
+C144	ଏ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C144 9x (all seen)
+C82,C89	କ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C82 18x (all seen); C89 16x (all seen)
+C141	ଝ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C141 9x (all seen)
+C44	ଣି	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C44 30x (all seen 12:20)
+C53,C73,C88	ଣ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C53 26x (all seen 12:20); C73 21x (all seen 12:20); C88 16x (all seen)
+C48	ତ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C48 29x (all seen 12:20)
+C200	ନ୍ତ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C200 6x (all seen)
+C105	ସ୍ଥ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C105 13x (all seen)
+C69	ଦ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C69 22x (all seen 12:20)
+C64,C59,C66	ନ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C64 24x (all seen 12:20); C59 25x (all seen 12:20); C66 24x (all seen 12:20)
+C85	୍ୟ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C85 16x (all seen)
+C83	ପୁ|ୟ	(fontkey flags 12:05: ମାୟା p5 y1717, ନୟନ p6 y1652, ତନୟ p8 y1257 print the same shape as ୟ) candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C83 18x (all seen)
+C138	ପ୍ର	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C138 10x (all seen)
+C316	ଫ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C316 4x (all seen)
+C103	ବ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C103 13x (all seen)
+C51,C153	ମ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C51 27x (all seen 12:20); C153 9x (all seen)
+C33	ଯ	(p4 y1114 ପ of ପରମ moved to C36 after fontkey flag) candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C33 39x (all seen 12:20)
+C56,C70	ର୍	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C56 26x (all seen 12:20; C70 largest = title-size ର୍ p3 y579); C70 22x (all seen 12:20; largest = title-size ର୍ p3 y579)
+C78	ରୁ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C78 20x (all seen)
+C99	ଲା|ଲୋ	(audit: one word କମଳଲୋଚନ) candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C99 14x (all seen)
+C150	ଲ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C150 9x (all seen)
+C100,C195	ଲା|ଲୋ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C100 14x (all seen); C195 7x (all seen)
+C190	ଶି	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C190 7x (all seen)
+C278	ସ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C278 4x (all seen)
+C129	ସୁ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C129 10x (all seen)
+C98	ହ	candidate_sheet 2026-10-27 12:15, one consistent shape, trusted words all contain the reading (rule_candidates): C98 14x (all seen)
+C866	ଷ୍ଠ	1x: ଯୁଧିଷ୍ଠିର p10 y892 (seen on image 12:05)
+C113	ଆ	candidate_sheet 12:40 (80–90% word agreement batch), one consistent shape: 13x (all seen)
+C149	କୁ	candidate_sheet 12:40 (80–90% word agreement batch), one consistent shape: 9x (all seen)
+C55	ପି	candidate_sheet 12:40 (80–90% word agreement batch), one consistent shape: 26x (all seen 13:30)
+C106	ନ	candidate_sheet 12:40 (80–90% word agreement batch), one consistent shape: 13x (all seen)
+C54,C867,C135	ଥ	split 12:45 (C54 -> C54 20x + C867 6x); all members contain ଥ (some with fused ର୍ hook: ପାର୍ଥ, ଅର୍ଥ; some plain: ମିଥ୍ୟା); C135 10x same; all seen
+C50	କୃ	split 12:45: C50 20x all କୃ (କୃଷ୍ଣ, ପ୍ରକୃତି), all seen
+C868	କୁ	split 12:45 from C50: 8x all କୁ (ଫଳିବାକୁ, ପୁରକୁ), all seen
+C43,C46	କ	split 12:50 (C43 23x after C869 9x split off; C46 28x after 1 piece to C870); sheets: all କ (all seen 13:30)
+C122	ହ୍ମ	split 12:50: 7x all ହ୍ମ of ବ୍ରହ୍ମ (p5 y1448, a piece in ସୁଭଦ୍ରାର, probably of ଭ, moved out to an unruled cluster after fontkey flags) (3 odd pieces to C871), all seen
+C207	ବୃ	split 12:50: 5x all ବୃ (ବୃନ୍ଦାବନ), all seen

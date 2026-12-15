@@ -52,8 +52,8 @@ Errors seen in a 3-line trial: ଳ read as ଲ, ଁ read as ି, a stray extra v
 - Base: `ori.traineddata` from [tesseract-ocr/tessdata_best](https://github.com/tesseract-ocr/tessdata_best).
 - Training data: 200 lines of the 1957 printing whose readings were settled with high or medium confidence, each with 3 distorted copies; line images trimmed to their text band. The 48 test lines were never used for training.
 - Settings: Tesseract LSTM fine-tuning, learning rate 0.002 with `--reset_learning_rate`, 2400 iterations, a single run.
-- The reference readings came from independent AI readers, letter-shape checks and judging rounds, run by Claude (Anthropic) agents under the maintainer's direction. That workflow is **not part of this release**.
-- The training lines, page images and reference text are **not included**. Only the model, the two small scripts, and this card are.
+- The reference readings came from independent AI readers, letter-shape checks and judging rounds, run by Claude (Anthropic) agents under the maintainer's direction. The scripts and briefs are in [`workflow/`](workflow/), but they have only been syntax-checked, not run end to end, and need data you must supply (see `workflow/README.md`).
+- The training lines, page images and reference text are **not included**. The model, the OCR scripts in `tools/`, the workflow in `workflow/`, and this card are.
 
 ## Source book
 
