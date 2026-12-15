@@ -4,7 +4,7 @@
 
 `model/final6_trim2400.traineddata` is a **modified version** of `ori.traineddata` from
 [tesseract-ocr/tessdata_best](https://github.com/tesseract-ocr/tessdata_best) (Apache-2.0).
-It was changed by fine-tuning the LSTM network on line images of one printed book (see `README.md`).
+It was changed by fine-tuning the LSTM network on line images of one printed book (so far) (see `README.md`).
 
 ## Third-party software and data
 
@@ -13,10 +13,13 @@ It was changed by fine-tuning the LSTM network on line images of one printed boo
 
 ## About the source book
 
-The model was trained on line images taken from a 1957 printing of *Artha Koili*, digitised by Srujanika and
-hosted on archive.org (item `artha-koili-1957-np`). **No page images, line images or text from that scan are
-included in this repository**; only model weights. The copyright status of the 1957 printing and of the scan
-has not been established by the maintainer. If you are a rights holder and have a concern, contact the maintainer.
+The first model was trained on line images taken from a 1957 printing of *Artha Koili* (creator given as Jagannath Das),
+scanned by Srujanika and hosted on archive.org (item `artha-koili-1957-np`; source listed there: odiabibhaba.in).
+**No page images, line images or text from that scan are included in this repository**; only model weights.
+The archive.org item carries no licence statement, and the Odia Bibhaba site states no reuse licence (it says some of its
+books' copyright periods have not expired, and that it will remove material on proof of a rights claim). The maintainer has
+not established the copyright status of the 1957 printing or the scan. If you are a rights holder and have a concern,
+please open an issue on this repository.
 
 ## No warranty
 

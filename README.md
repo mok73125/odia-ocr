@@ -1,10 +1,12 @@
-# Odia letterpress OCR, tuned on one 1957 book (*Artha Koili*)
+# Odia letterpress OCR (started with *Artha Koili*, 1957)
 
-A Tesseract 5 line-recognition model for **old letterpress Odia**, fine-tuned on one book: *Artha Koili* (ଅର୍ଥ କୋଇଲି), the 1957 Cuttack printing. It reads **one printed line of text at a time** and returns Unicode Odia.
+A Tesseract 5 line-recognition model for **old letterpress Odia**. The project's aim is a free, improvable Odia OCR for old printed books, for people and for AI tools. It **started with one book**, *Artha Koili* (ଅର୍ଥ କୋଇଲି), the 1957 Cuttack printing, and this first model was trained only on that book. It has **not yet been used on any other text**. It reads **one printed line of text at a time** and returns Unicode Odia.
+
+The plan is to retrain it on further Odia books as their text is checked, and to publish each result here.
 
 > **Read this first**
 > - The training text was settled by **AI agents** reading the page images. **No fluent Odia reader has checked it**, so error figures below are measured against unchecked reference text.
-> - The model knows **one typeface from one book**. On other books expect worse results unless you fine-tune it on that book. This was not tested here.
+> - This first model knows **one typeface from one book**. On other books expect worse results unless you fine-tune it on that book. This was not tested here.
 > - About **1 character in 10 is still wrong on this book**. Treat output as a draft to correct against the image, not as finished text.
 
 ## What it is for
