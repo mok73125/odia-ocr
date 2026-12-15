@@ -36,6 +36,6 @@ ok, n_c = [], 0
 with ThreadPoolExecutor(2) as ex:
     for lid, good, info in ex.map(make, jobs):
         if good: ok.append(os.path.abspath(f'{out}/{lid}.lstmf')); n_c += info == 'cached'
-        else: print('FAILED', lid, info)
+        else: print('FAILED', lid, info or '(no error text: often the crop holds pieces of a neighbouring line; try trim_crop.py on it)')
 open(f'{out}/list.txt', 'w').write('\n'.join(ok) + '\n')
 print(len(ok), 'lstmf files', f'({n_c} from cache)')

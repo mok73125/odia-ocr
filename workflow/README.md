@@ -6,7 +6,7 @@ These are the scripts and briefs used to build the training text for the model i
 
 - **Machine-only stages were run, on synthetic data.** `../examples/run_example.sh` builds a small project from random Odia syllables (no book content) and runs them. They ran without error. The scores it prints mean nothing; the run only shows the tools work and which files they expect. Last run: 15 December 2026, Tesseract 5.3.4.
 - **The AI-agent stages were not run here.** Reader and judge briefs (`briefs/`), `judge_ingest.py` and the evidence-judging loop were used on the original book but not re-run in this repo. Treat them as a record of what we did.
-- **Not run at all on the synthetic project:** `kfold*.sh`, `retrain_settled.sh` (changed, not run), `trim_crop.py`/`--trim` scoring, the shape-search and rule tools (`shape_*`, `candidate_sheet.py`, `rule_*`, `fit_broken.py`, `split_cluster.py`, `cluster_words.py`), and about 25 smaller helpers. They compile, nothing more is claimed.
+- **Not run at all on the synthetic project:** `kfold*.sh`, `retrain_settled.sh` (changed, not run), `--trim` scoring (`trim_crop.py` itself was run on two lines), the shape-search and rule tools (`shape_*`, `candidate_sheet.py`, `rule_*`, `fit_broken.py`, `split_cluster.py`, `cluster_words.py`), and about 25 smaller helpers. They compile, nothing more is claimed.
 - **The data is not here.** No page images, settled text, gold lines, training pairs or checkpoints of the real book are included. The 1957 font-key rules in `fontkey/` apply to that one printing.
 - **Translation-side tools** are in [`translation/`](translation/).
 
@@ -18,8 +18,8 @@ Run on the synthetic project, in this order: `segment.py`, `build_pairs.py`, `ce
 - **Training needs `tools/tessdata/configs/`** (copied from your Tesseract install) next to `ori.traineddata`. Without it, `lstm.train` cannot be found.
 - **Hardcoded page ranges (2–14, from the original book)** are replaced by "every `src/pages/p-NN.png` present" in `fontkey.py`, `glyphs.py`, `map_lines.py`, `align.py`, `align2.py`, `packets.py`, and for `segment.py` by every image matching the pattern.
 - **Duplicate training rows:** `exp.sh` and `retrain_settled.sh` added the original lines twice (`augment.py` already writes them). Duplicates were built in parallel and corrupted each other: on the synthetic data an experiment scored 90% error before the fix and 48% after. Fixed by keeping each line id once. `retrain_settled.sh` was edited the same way but not run.
-- **Not fixed:** `map_lines.py` rewrites `notes/linemap.tsv` from only the pages you give it, so running it on one page wipes the other pages' rows.
-- **Not explained:** 3 of the 56 synthetic training lines (plus their augmented copies) failed to turn into training files (`FAILED <id>` from `ft_prepare.py`). Single words from those lines made training files fine on their own, and I did not find the cause.
+- **Line map overwritten:** `map_lines.py` rewrote `notes/linemap.tsv` from only the pages you gave it, wiping the other pages. It now keeps the rows of pages you didn't give (checked: running it on page 2 left all 112 rows).
+- **Lines that fail to become training files:** 3 of the 56 synthetic lines (plus augmented copies) printed `FAILED <id>` in `ft_prepare.py`. Cause found for two of them: the raw crop held a sliver of the neighbouring line, and Tesseract produced no training file; the same lines trimmed with `trim_crop.py` built fine (checked on p01 L07 and p03 L07; the third, an augmented copy of a line that otherwise worked, was not looked into). So train on trimmed crops, as the real model was. `ft_prepare.py` now says so in its FAILED message.
 
 ## Folder layout the scripts expect (`$P`)
 

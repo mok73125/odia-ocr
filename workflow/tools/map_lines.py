@@ -38,4 +38,8 @@ for pg in pages:
         i, j = pi, pj
     for la, cr, s in reversed(out): rows.append(f'{pg}\t{la}\t{cr}\t{s:.2f}')
     print(pg, len(A), 'A lines', len(C), 'crops', len(out), 'matched; low-sim', sum(1 for *_, s in out if s < 0.3))
-open(f'{P}/notes/linemap.tsv', 'w').write('page\tlineA\tcrop\tsim\n' + '\n'.join(rows) + '\n')
+# Keep the rows of pages NOT given on the command line (this used to overwrite the whole file with only the given pages)
+_f = f'{P}/notes/linemap.tsv'; _done = {r.split('\t')[0] for r in rows}
+_old = [r for r in (open(_f, encoding='utf-8').read().splitlines()[1:] if os.path.exists(_f) else []) if r.split('\t')[0] not in _done]
+_all = sorted(_old + rows, key=lambda r: (r.split('\t')[0], r.split('\t')[1]))
+open(_f, 'w', encoding='utf-8').write('page\tlineA\tcrop\tsim\n' + '\n'.join(_all) + '\n')
